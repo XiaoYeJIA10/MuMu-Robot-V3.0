@@ -33,8 +33,11 @@ MuMu V3.0 升级成了一台用**纸壳 + STM32最小系统板+SU-03T语音板**
 
 **第 1 步：备料**。按「整体框图」清点物料，主控板、语音板可直接用资料包里的 Gerber 打板，焊接方式见 `立创EDA工程/`
 ![整体框图.png](https://image.lceda.cn/oshwhub/pullImage/83a5bea02f1b4a6b84f8390d5a594035.png)
-**第 2 步：做外壳（纸壳版）**。按尺寸图纸裁剪纸壳：正脸 55×45（挖 25×17 视窗）、头顶 55×45、后背 55×45、左右侧各 45×45，额头装饰件造型可自定义。
-![机器人图纸参考.png](https://image.lceda.cn/oshwhub/pullImage/731a0a19288a42b3bda8d458346912ee.png)
+**第 2 步：做外壳（纸壳版）**。 
+按尺寸图纸裁剪纸壳：正脸 55×45（挖 25×17 视窗）、头顶 55×45、后背 55×45、左右侧各 45×45，额头装饰件造型可自定义。
+
+![机器人图纸参考.png](https://github.com/XiaoYeJIA10/MuMu-Robot-V3.0/blob/main/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9B%BE%E7%BA%B8%E5%8F%82%E8%80%83.png?raw=true)
+
 ![纸壳正视.jpg](https://image.lceda.cn/oshwhub/pullImage/18cecfc20e8046159dda62edb26ce103.jpg)
 ![纸壳侧视.jpg](https://image.lceda.cn/oshwhub/pullImage/8b4aaae3bc1943ad92e5f9a5c9bff575.jpg)
 ![纸壳内部粘胶.jpg](https://image.lceda.cn/oshwhub/pullImage/1bc2230f039b4bcf8c21de68bd1ee4d4.jpg)
@@ -43,7 +46,7 @@ MuMu V3.0 升级成了一台用**纸壳 + STM32最小系统板+SU-03T语音板**
 **第 3 步：装舵机并校准中位**。把两颗 SG90 固定进头部，**先烧录好主控固件、上电让舵机自动回到初始角度，再拧上舵盘**，否则装上后容易顶齿或撞壳。
 ![舵机连接图.jpg](https://image.lceda.cn/oshwhub/pullImage/3ff1ddd6f7454195a635d98abe927021.jpg)
 ![舵机位置校正.jpg](https://image.lceda.cn/oshwhub/pullImage/76846f257b1549c1926d40005dceeab4.jpg)
-![舵机与纸壳装配示意图.jpg](https://image.lceda.cn/oshwhub/pullImage/52c43019463f4101ade52ab5797655cf.jpg)
+![舵机与纸壳装配示意图.jpg](https://github.com/XiaoYeJIA10/MuMu-Robot-V3.0/blob/main/%E8%88%B5%E6%9C%BA%E4%B8%8E%E7%BA%B8%E5%A3%B3%E8%A3%85%E9%85%8D%E7%A4%BA%E6%84%8F%E5%9B%BE.jpg?raw=true)
 图：纸壳内部舵机安装位置与舵盘位置校正
 
 **第 4 步：装屏幕**。OLED 模组从纸壳内侧贴进 25×17 视窗，排线走头部内腔，用双面胶/泡棉固定。
