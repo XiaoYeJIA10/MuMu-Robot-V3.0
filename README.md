@@ -2,6 +2,7 @@
 [抖音视频--功能演示及介绍](https://v.douyin.com/81mPifgFVjs/)
 ## 项目简介
 MuMu V3.0 升级成了一台用**纸壳 + STM32最小系统板+SU-03T语音板**就能做出来的桌面小机器人。主控是 STM32F103C8T6，外接一块离线语音识别模块、两颗 SG90 舵机、一块 0.96 寸 OLED 和两路红外传感器，另配M38蓝牙模块能连接手机播放音乐。它能点头、抬手、摇头；动态随机表情；手势跟踪。
+![封面](https://github.com/XiaoYeJIA10/MuMu-Robot-V3.0/blob/main/MuMu%20V3.0%20%E6%8A%96%E9%9F%B3%E5%B0%81%E9%9D%A2.png?raw=true)
 ![机器人主视图.jpg](https://image.lceda.cn/oshwhub/pullImage/b8293277bc824e4abb663097c191df63.jpg)
 ## 项目功能
 * **语音交互**：
